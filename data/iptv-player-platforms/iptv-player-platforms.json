@@ -1,0 +1,466 @@
+{
+  "title": "IPTV players by platform",
+  "url": "https://nightmaretv.net/compare",
+  "checked": "2026-12-02",
+  "license": "CC0-1.0",
+  "license_note": "Dedicated to the public domain under CC0 1.0. Use it freely, no attribution required.",
+  "maintainer": "Nightmare TV (nightmaretv.net). We make one of the listed players.",
+  "corrections": "support@nightmaretv.net",
+  "rules": "yes = an official build from the developer is available; no = the developer's own pages show it is not offered; unverified = no clear evidence either way; in testing = not released yet. Unofficial ports, emulators and look-alike apps do not count.",
+  "platforms": [
+    {
+      "id": "windows",
+      "label": "Windows"
+    },
+    {
+      "id": "macos",
+      "label": "Mac"
+    },
+    {
+      "id": "android_tv",
+      "label": "Android TV / Google TV"
+    },
+    {
+      "id": "fire_tv",
+      "label": "Fire TV"
+    },
+    {
+      "id": "android_phone",
+      "label": "Android phone / tablet"
+    },
+    {
+      "id": "iphone_ipad",
+      "label": "iPhone / iPad"
+    },
+    {
+      "id": "apple_tv",
+      "label": "Apple TV"
+    },
+    {
+      "id": "samsung_tizen",
+      "label": "Samsung TV (Tizen)"
+    },
+    {
+      "id": "lg_webos",
+      "label": "LG TV (webOS)"
+    }
+  ],
+  "players": [
+    {
+      "name": "Nightmare TV",
+      "developer": "Nightmare TV (this site)",
+      "price": "Paid; 7-day trial, no card",
+      "cells": {
+        "windows": {
+          "status": "yes",
+          "note": "Microsoft Store or installer",
+          "source": "https://nightmaretv.net/where-to-download"
+        },
+        "macos": {
+          "status": "yes",
+          "note": "",
+          "source": "https://nightmaretv.net/where-to-download"
+        },
+        "android_tv": {
+          "status": "yes",
+          "note": "Google Play",
+          "source": "https://nightmaretv.net/where-to-download"
+        },
+        "fire_tv": {
+          "status": "yes",
+          "note": "APK install, Fire OS 6 or newer",
+          "source": "https://nightmaretv.net/where-to-download"
+        },
+        "android_phone": {
+          "status": "yes",
+          "note": "Google Play",
+          "source": "https://nightmaretv.net/where-to-download"
+        },
+        "iphone_ipad": {
+          "status": "in testing",
+          "note": "not released yet",
+          "source": ""
+        },
+        "apple_tv": {
+          "status": "no",
+          "note": "",
+          "source": ""
+        },
+        "samsung_tizen": {
+          "status": "no",
+          "note": "",
+          "source": ""
+        },
+        "lg_webos": {
+          "status": "no",
+          "note": "",
+          "source": ""
+        }
+      }
+    },
+    {
+      "name": "TiviMate",
+      "developer": "Armobsoft FZE",
+      "price": "Free, paid Premium",
+      "cells": {
+        "windows": {
+          "status": "no",
+          "note": "Android TV app only",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        },
+        "macos": {
+          "status": "no",
+          "note": "Android TV app only",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        },
+        "android_tv": {
+          "status": "yes",
+          "note": "Google Play",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        },
+        "fire_tv": {
+          "status": "unverified",
+          "note": "no Amazon Appstore listing found",
+          "source": ""
+        },
+        "android_phone": {
+          "status": "unverified",
+          "note": "Google Play says it is not optimized for phones or tablets",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        },
+        "iphone_ipad": {
+          "status": "no",
+          "note": "Android TV app only",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        },
+        "apple_tv": {
+          "status": "no",
+          "note": "Android TV app only",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        },
+        "samsung_tizen": {
+          "status": "no",
+          "note": "Android TV app only",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        },
+        "lg_webos": {
+          "status": "no",
+          "note": "Android TV app only",
+          "source": "https://play.google.com/store/apps/details?id=ar.tvplayer.tv"
+        }
+      }
+    },
+    {
+      "name": "IPTV Smarters Pro",
+      "developer": "WHMCS Smarters",
+      "price": "Free, paid Premium",
+      "cells": {
+        "windows": {
+          "status": "yes",
+          "note": "download from the developer (archived page)",
+          "source": "https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/"
+        },
+        "macos": {
+          "status": "yes",
+          "note": "download from the developer (archived page)",
+          "source": "https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/"
+        },
+        "android_tv": {
+          "status": "yes",
+          "note": "APK from the developer",
+          "source": "https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/"
+        },
+        "fire_tv": {
+          "status": "yes",
+          "note": "APK from the developer",
+          "source": "https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/"
+        },
+        "android_phone": {
+          "status": "yes",
+          "note": "APK from the developer",
+          "source": "https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/"
+        },
+        "iphone_ipad": {
+          "status": "yes",
+          "note": "as Smarters Player Lite",
+          "source": "https://apps.apple.com/us/app/smarters-player-lite/id1628995509"
+        },
+        "apple_tv": {
+          "status": "yes",
+          "note": "as Smarters Player Lite",
+          "source": "https://apps.apple.com/us/app/smarters-player-lite/id1628995509"
+        },
+        "samsung_tizen": {
+          "status": "yes",
+          "note": "Samsung store listing, last updated 2023",
+          "source": "https://www.samsung.com/us/appstore/app/G20264015560"
+        },
+        "lg_webos": {
+          "status": "unverified",
+          "note": "developer names the LG store, listing not found",
+          "source": ""
+        }
+      }
+    },
+    {
+      "name": "OTT Navigator",
+      "developer": "Scillarium Studio",
+      "price": "Free, paid Premium",
+      "cells": {
+        "windows": {
+          "status": "no",
+          "note": "developer FAQ: no desktop version",
+          "source": "https://faq.ott-nav.com/"
+        },
+        "macos": {
+          "status": "no",
+          "note": "developer FAQ: no desktop version",
+          "source": "https://faq.ott-nav.com/"
+        },
+        "android_tv": {
+          "status": "yes",
+          "note": "",
+          "source": "https://faq.ott-nav.com/about/downloads"
+        },
+        "fire_tv": {
+          "status": "yes",
+          "note": "standalone APK",
+          "source": "https://faq.ott-nav.com/about/downloads"
+        },
+        "android_phone": {
+          "status": "yes",
+          "note": "",
+          "source": "https://faq.ott-nav.com/about/downloads"
+        },
+        "iphone_ipad": {
+          "status": "no",
+          "note": "developer FAQ: runs only on Android",
+          "source": "https://faq.ott-nav.com/basics/smart-tv"
+        },
+        "apple_tv": {
+          "status": "no",
+          "note": "developer FAQ: runs only on Android",
+          "source": "https://faq.ott-nav.com/basics/smart-tv"
+        },
+        "samsung_tizen": {
+          "status": "no",
+          "note": "developer FAQ: no Tizen version",
+          "source": "https://faq.ott-nav.com/basics/smart-tv"
+        },
+        "lg_webos": {
+          "status": "no",
+          "note": "developer FAQ: no webOS version",
+          "source": "https://faq.ott-nav.com/basics/smart-tv"
+        }
+      }
+    },
+    {
+      "name": "VLC",
+      "developer": "VideoLAN",
+      "price": "Free, open source",
+      "cells": {
+        "windows": {
+          "status": "yes",
+          "note": "",
+          "source": "https://www.videolan.org/vlc/"
+        },
+        "macos": {
+          "status": "yes",
+          "note": "",
+          "source": "https://www.videolan.org/vlc/"
+        },
+        "android_tv": {
+          "status": "yes",
+          "note": "",
+          "source": "https://www.videolan.org/vlc/download-android.html"
+        },
+        "fire_tv": {
+          "status": "yes",
+          "note": "Amazon Appstore",
+          "source": "https://www.amazon.com/dp/B00U65KQMQ"
+        },
+        "android_phone": {
+          "status": "yes",
+          "note": "",
+          "source": "https://www.videolan.org/vlc/download-android.html"
+        },
+        "iphone_ipad": {
+          "status": "yes",
+          "note": "App Store",
+          "source": "https://www.videolan.org/vlc/download-ios.html"
+        },
+        "apple_tv": {
+          "status": "yes",
+          "note": "App Store",
+          "source": "https://www.videolan.org/vlc/download-appletv.html"
+        },
+        "samsung_tizen": {
+          "status": "unverified",
+          "note": "not on VideoLAN's platform list",
+          "source": ""
+        },
+        "lg_webos": {
+          "status": "unverified",
+          "note": "not on VideoLAN's platform list",
+          "source": ""
+        }
+      }
+    },
+    {
+      "name": "Kodi",
+      "developer": "Kodi Foundation",
+      "price": "Free, open source",
+      "cells": {
+        "windows": {
+          "status": "yes",
+          "note": "",
+          "source": "https://kodi.tv/download/windows"
+        },
+        "macos": {
+          "status": "yes",
+          "note": "",
+          "source": "https://kodi.tv/download/macos"
+        },
+        "android_tv": {
+          "status": "yes",
+          "note": "Google Play",
+          "source": "https://kodi.tv/download/android"
+        },
+        "fire_tv": {
+          "status": "yes",
+          "note": "APK install (official wiki)",
+          "source": "https://kodi.wiki/view/HOW-TO:Install_Kodi_on_Fire_TV"
+        },
+        "android_phone": {
+          "status": "yes",
+          "note": "Google Play",
+          "source": "https://kodi.tv/download/android"
+        },
+        "iphone_ipad": {
+          "status": "yes",
+          "note": "sideload only, not in the App Store",
+          "source": "https://kodi.tv/download/ios"
+        },
+        "apple_tv": {
+          "status": "yes",
+          "note": "sideload only, not in the App Store",
+          "source": "https://kodi.tv/download/tvos"
+        },
+        "samsung_tizen": {
+          "status": "unverified",
+          "note": "no Tizen download page",
+          "source": ""
+        },
+        "lg_webos": {
+          "status": "yes",
+          "note": "file install, not from the LG store",
+          "source": "https://kodi.tv/download/webos"
+        }
+      }
+    },
+    {
+      "name": "Megacubo",
+      "developer": "EdenwareApps",
+      "price": "Free, open source; optional paid Premium",
+      "cells": {
+        "windows": {
+          "status": "yes",
+          "note": "",
+          "source": "https://github.com/EdenwareApps/Megacubo/releases/latest"
+        },
+        "macos": {
+          "status": "yes",
+          "note": "",
+          "source": "https://github.com/EdenwareApps/Megacubo/releases/latest"
+        },
+        "android_tv": {
+          "status": "yes",
+          "note": "APK from the developer",
+          "source": "https://megacubo.tv/"
+        },
+        "fire_tv": {
+          "status": "unverified",
+          "note": "no Fire TV page found",
+          "source": ""
+        },
+        "android_phone": {
+          "status": "yes",
+          "note": "APK from the developer",
+          "source": "https://github.com/EdenwareApps/Megacubo/releases/latest"
+        },
+        "iphone_ipad": {
+          "status": "unverified",
+          "note": "not on the developer's platform list",
+          "source": ""
+        },
+        "apple_tv": {
+          "status": "unverified",
+          "note": "not on the developer's platform list",
+          "source": ""
+        },
+        "samsung_tizen": {
+          "status": "unverified",
+          "note": "not on the developer's platform list",
+          "source": ""
+        },
+        "lg_webos": {
+          "status": "unverified",
+          "note": "not on the developer's platform list",
+          "source": ""
+        }
+      }
+    },
+    {
+      "name": "MyIPTV Player",
+      "developer": "Vbfnet Apps",
+      "price": "Free",
+      "cells": {
+        "windows": {
+          "status": "yes",
+          "note": "Microsoft Store",
+          "source": "https://apps.microsoft.com/detail/9pjj2nmbf0tr"
+        },
+        "macos": {
+          "status": "unverified",
+          "note": "",
+          "source": ""
+        },
+        "android_tv": {
+          "status": "unverified",
+          "note": "Google Play page does not show TV support",
+          "source": "https://play.google.com/store/apps/details?id=com.vbfnetapps.myiptvplayer"
+        },
+        "fire_tv": {
+          "status": "unverified",
+          "note": "",
+          "source": ""
+        },
+        "android_phone": {
+          "status": "yes",
+          "note": "Google Play",
+          "source": "https://play.google.com/store/apps/details?id=com.vbfnetapps.myiptvplayer"
+        },
+        "iphone_ipad": {
+          "status": "unverified",
+          "note": "",
+          "source": ""
+        },
+        "apple_tv": {
+          "status": "unverified",
+          "note": "",
+          "source": ""
+        },
+        "samsung_tizen": {
+          "status": "unverified",
+          "note": "",
+          "source": ""
+        },
+        "lg_webos": {
+          "status": "unverified",
+          "note": "",
+          "source": ""
+        }
+      }
+    }
+  ]
+}

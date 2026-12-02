@@ -1,0 +1,73 @@
+player,developer,price,platform,status,note,source,checked
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",windows,yes,Microsoft Store or installer,https://nightmaretv.net/where-to-download,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",macos,yes,,https://nightmaretv.net/where-to-download,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",android_tv,yes,Google Play,https://nightmaretv.net/where-to-download,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",fire_tv,yes,"APK install, Fire OS 6 or newer",https://nightmaretv.net/where-to-download,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",android_phone,yes,Google Play,https://nightmaretv.net/where-to-download,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",iphone_ipad,in testing,not released yet,,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",apple_tv,no,,,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",samsung_tizen,no,,,2026-12-02
+Nightmare TV,Nightmare TV (this site),"Paid; 7-day trial, no card",lg_webos,no,,,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",windows,no,Android TV app only,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",macos,no,Android TV app only,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",android_tv,yes,Google Play,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",fire_tv,unverified,no Amazon Appstore listing found,,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",android_phone,unverified,Google Play says it is not optimized for phones or tablets,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",iphone_ipad,no,Android TV app only,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",apple_tv,no,Android TV app only,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",samsung_tizen,no,Android TV app only,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+TiviMate,Armobsoft FZE,"Free, paid Premium",lg_webos,no,Android TV app only,https://play.google.com/store/apps/details?id=ar.tvplayer.tv,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",windows,yes,download from the developer (archived page),https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",macos,yes,download from the developer (archived page),https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",android_tv,yes,APK from the developer,https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",fire_tv,yes,APK from the developer,https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",android_phone,yes,APK from the developer,https://web.archive.org/web/20260810160911/https://www.iptvsmarters.com/download/,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",iphone_ipad,yes,as Smarters Player Lite,https://apps.apple.com/us/app/smarters-player-lite/id1628995509,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",apple_tv,yes,as Smarters Player Lite,https://apps.apple.com/us/app/smarters-player-lite/id1628995509,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",samsung_tizen,yes,"Samsung store listing, last updated 2023",https://www.samsung.com/us/appstore/app/G20264015560,2026-12-02
+IPTV Smarters Pro,WHMCS Smarters,"Free, paid Premium",lg_webos,unverified,"developer names the LG store, listing not found",,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",windows,no,developer FAQ: no desktop version,https://faq.ott-nav.com/,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",macos,no,developer FAQ: no desktop version,https://faq.ott-nav.com/,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",android_tv,yes,,https://faq.ott-nav.com/about/downloads,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",fire_tv,yes,standalone APK,https://faq.ott-nav.com/about/downloads,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",android_phone,yes,,https://faq.ott-nav.com/about/downloads,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",iphone_ipad,no,developer FAQ: runs only on Android,https://faq.ott-nav.com/basics/smart-tv,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",apple_tv,no,developer FAQ: runs only on Android,https://faq.ott-nav.com/basics/smart-tv,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",samsung_tizen,no,developer FAQ: no Tizen version,https://faq.ott-nav.com/basics/smart-tv,2026-12-02
+OTT Navigator,Scillarium Studio,"Free, paid Premium",lg_webos,no,developer FAQ: no webOS version,https://faq.ott-nav.com/basics/smart-tv,2026-12-02
+VLC,VideoLAN,"Free, open source",windows,yes,,https://www.videolan.org/vlc/,2026-12-02
+VLC,VideoLAN,"Free, open source",macos,yes,,https://www.videolan.org/vlc/,2026-12-02
+VLC,VideoLAN,"Free, open source",android_tv,yes,,https://www.videolan.org/vlc/download-android.html,2026-12-02
+VLC,VideoLAN,"Free, open source",fire_tv,yes,Amazon Appstore,https://www.amazon.com/dp/B00U65KQMQ,2026-12-02
+VLC,VideoLAN,"Free, open source",android_phone,yes,,https://www.videolan.org/vlc/download-android.html,2026-12-02
+VLC,VideoLAN,"Free, open source",iphone_ipad,yes,App Store,https://www.videolan.org/vlc/download-ios.html,2026-12-02
+VLC,VideoLAN,"Free, open source",apple_tv,yes,App Store,https://www.videolan.org/vlc/download-appletv.html,2026-12-02
+VLC,VideoLAN,"Free, open source",samsung_tizen,unverified,not on VideoLAN's platform list,,2026-12-02
+VLC,VideoLAN,"Free, open source",lg_webos,unverified,not on VideoLAN's platform list,,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",windows,yes,,https://kodi.tv/download/windows,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",macos,yes,,https://kodi.tv/download/macos,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",android_tv,yes,Google Play,https://kodi.tv/download/android,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",fire_tv,yes,APK install (official wiki),https://kodi.wiki/view/HOW-TO:Install_Kodi_on_Fire_TV,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",android_phone,yes,Google Play,https://kodi.tv/download/android,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",iphone_ipad,yes,"sideload only, not in the App Store",https://kodi.tv/download/ios,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",apple_tv,yes,"sideload only, not in the App Store",https://kodi.tv/download/tvos,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",samsung_tizen,unverified,no Tizen download page,,2026-12-02
+Kodi,Kodi Foundation,"Free, open source",lg_webos,yes,"file install, not from the LG store",https://kodi.tv/download/webos,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",windows,yes,,https://github.com/EdenwareApps/Megacubo/releases/latest,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",macos,yes,,https://github.com/EdenwareApps/Megacubo/releases/latest,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",android_tv,yes,APK from the developer,https://megacubo.tv/,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",fire_tv,unverified,no Fire TV page found,,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",android_phone,yes,APK from the developer,https://github.com/EdenwareApps/Megacubo/releases/latest,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",iphone_ipad,unverified,not on the developer's platform list,,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",apple_tv,unverified,not on the developer's platform list,,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",samsung_tizen,unverified,not on the developer's platform list,,2026-12-02
+Megacubo,EdenwareApps,"Free, open source; optional paid Premium",lg_webos,unverified,not on the developer's platform list,,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,windows,yes,Microsoft Store,https://apps.microsoft.com/detail/9pjj2nmbf0tr,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,macos,unverified,,,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,android_tv,unverified,Google Play page does not show TV support,https://play.google.com/store/apps/details?id=com.vbfnetapps.myiptvplayer,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,fire_tv,unverified,,,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,android_phone,yes,Google Play,https://play.google.com/store/apps/details?id=com.vbfnetapps.myiptvplayer,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,iphone_ipad,unverified,,,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,apple_tv,unverified,,,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,samsung_tizen,unverified,,,2026-12-02
+MyIPTV Player,Vbfnet Apps,Free,lg_webos,unverified,,,2026-12-02
